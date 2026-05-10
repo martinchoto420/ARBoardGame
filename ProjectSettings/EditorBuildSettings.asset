@@ -9,5 +9,11 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: a3b83dc9cb4943aea9b9e3796ed84be9, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: dddf405c468ed1090a082b3a0c327881, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 2fa61c75d135fd8768c309fc627b1a61, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2687da1f0dda90cdc95f69543ce1e9f1, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: d78221e5ae61e947f8ffa7b1d3334ed3, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: df819940352bab8c086d0c3929899f7b, type: 2}
   m_UseUCBPForAssetBundles: 0
